@@ -22,14 +22,22 @@
         },
         "center_of_mass": {
           "enabled": true,
-          "expected": [10.0, 20.0, 30.0],
+          "expected": [
+            10.0,
+            20.0,
+            30.0
+          ],
           "comparison": "vector_max_component",
           "tolerance": 1,
           "weight": 1
         },
         "bounding_box": {
           "enabled": true,
-          "expected": [10.0, 20.0, 30.0],
+          "expected": [
+            10.0,
+            20.0,
+            30.0
+          ],
           "comparison": "vector_max_component",
           "tolerance": 1,
           "weight": 1
@@ -59,6 +67,3948 @@
           "enabled": true,
           "expected": {
             "plane": 6
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD002",
+      "title": "Exercise 02",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 18750.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 5750.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            4.1667,
+            -4.1667,
+            5.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            50.0,
+            50.0,
+            10.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 8,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 18,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 8
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD003",
+      "title": "Exercise 03",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 58429.2037,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 15514.1593,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0,
+            -0.0,
+            5.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            100.0,
+            60.0,
+            10.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 8,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 18,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 6,
+            "cylinder": 2
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD004",
+      "title": "Exercise 04",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 548676.608,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 96086.7481,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            27.9434,
+            27.8689,
+            -0.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            127.0,
+            127.0,
+            127.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 16,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 42,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 12,
+            "cylinder": 4
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD005",
+      "title": "Exercise 05",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 50000.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 13950.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            48.6196,
+            -45.0372,
+            28.6397
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            50.0,
+            50.0,
+            20.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 2,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 22,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 54,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 22
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD006",
+      "title": "Exercise 06",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 54000.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 16500.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0,
+            -0.0,
+            22.5
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            30.0,
+            40.0,
+            45.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 3,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 32,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 77,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 32
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD007",
+      "title": "Exercise 07",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 15713.7063,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 6142.9819,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            7.8297,
+            0.938,
+            13.0033
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            40.3,
+            31.0,
+            31.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 12,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 517,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 1442,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 474,
+            "cylinder": 17,
+            "torus": 1,
+            "other": 25
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD008",
+      "title": "Exercise 08",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 22268.489,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 7867.5003,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0219,
+            10.996,
+            13.7563
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            49.9552,
+            34.8117,
+            30.4983
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 2,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 207,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 595,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 157,
+            "cylinder": 26,
+            "other": 24
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD009",
+      "title": "Exercise 09",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 69072.7411,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 31638.5384,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            2.679,
+            3.7531,
+            -10.7861
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            141.4214,
+            141.4361,
+            29.7625
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 483,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 1428,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 465,
+            "cylinder": 12,
+            "sphere": 6
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD010",
+      "title": "Exercise 10",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 2479389.1131,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 240364.2939,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -1.7789,
+            3.0197,
+            47.734
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            242.5,
+            126.5,
+            135.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 67,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 1433,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 3878,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 1143,
+            "cylinder": 57,
+            "sphere": 4,
+            "other": 229
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD011",
+      "title": "Exercise 11",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 1241563.8152,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 268486.5406,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            1.0348,
+            -0.4907,
+            9.9059
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            240.0,
+            240.0,
+            59.8318
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 63,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 1916,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 5307,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 1285,
+            "cylinder": 235,
+            "cone": 2,
+            "sphere": 9,
+            "other": 385
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD012",
+      "title": "Exercise 12",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 59392.4594,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 41326.5413,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            0.2989,
+            10.815
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            75.0,
+            130.0,
+            28.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 47,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 114,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 27,
+            "cylinder": 20
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD013",
+      "title": "Exercise 13",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 4029.0926,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 5025.978,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            -0.0,
+            20.0731
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            40.0,
+            40.0,
+            30.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 4,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 6,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 2,
+            "cone": 2
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD014",
+      "title": "Exercise 14",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 80797.0998,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 14696.1675,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0011,
+            0.0235,
+            8.7494
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            120.0,
+            40.0,
+            20.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 312,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 867,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 165,
+            "cylinder": 18,
+            "other": 129
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD015",
+      "title": "Exercise 15",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 32224.1126,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 16060.0943,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.249,
+            0.1111,
+            -0.6508
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            114.8889,
+            106.7938,
+            10.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 81,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 236,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 63,
+            "cylinder": 18
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD016",
+      "title": "Exercise 16",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 71175.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 11900.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.4031,
+            0.4971,
+            25.5374
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            30.0,
+            50.0,
+            50.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 10,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 24,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 10
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD017",
+      "title": "Exercise 17",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 205450.3228,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 63183.0296,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            16.3804,
+            4.4354,
+            44.8082
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            117.475,
+            114.2876,
+            85.344
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 71,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 172,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 20,
+            "cylinder": 22,
+            "sphere": 3,
+            "other": 26
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD018",
+      "title": "Exercise 18",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 162432.5253,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 43447.1245,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            -29.2372,
+            0.0001
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            69.0788,
+            156.5,
+            84.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 70,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 172,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 12,
+            "cylinder": 26,
+            "cone": 2,
+            "sphere": 4,
+            "torus": 2,
+            "other": 24
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD019",
+      "title": "Exercise 19",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 138307.7102,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 37651.6563,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -35.7279,
+            -22.82,
+            -21.6606
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            145.0,
+            50.0,
+            85.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 77,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 179,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 17,
+            "cylinder": 29,
+            "sphere": 5,
+            "torus": 11,
+            "other": 15
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD020",
+      "title": "Exercise 20",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 37110.8926,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 18710.1702,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -8.2729,
+            14.4325,
+            0.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            91.994,
+            32.0,
+            60.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 114,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 266,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 11,
+            "cylinder": 14,
+            "sphere": 11,
+            "torus": 24,
+            "other": 54
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD021",
+      "title": "Exercise 21",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 37330.7696,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 17745.9976,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -7.4637,
+            14.0178,
+            -0.0006
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            91.994,
+            32.883,
+            60.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 122,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 280,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 10,
+            "cylinder": 7,
+            "cone": 6,
+            "sphere": 12,
+            "torus": 25,
+            "other": 62
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD022",
+      "title": "Exercise 22",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 14800.8239,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 12261.0981,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            0.0,
+            5.2467
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            65.0,
+            65.0,
+            15.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 51,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 130,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 13,
+            "cylinder": 24,
+            "sphere": 4,
+            "torus": 4,
+            "other": 6
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD023",
+      "title": "Exercise 23",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 21059.7755,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 13059.6843,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0,
+            -0.0,
+            7.639
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            65.0,
+            65.0,
+            15.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 82,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 201,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 20,
+            "cylinder": 41,
+            "sphere": 12,
+            "torus": 9
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD024",
+      "title": "Exercise 24",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 23461.3103,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 7899.3476,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0001,
+            -0.0001,
+            7.7422
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            72.6218,
+            64.5,
+            22.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 40,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 90,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 11,
+            "cylinder": 14,
+            "cone": 1,
+            "torus": 1,
+            "other": 13
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD025",
+      "title": "Exercise 25",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 62363.5426,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 20939.0676,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            9.6187,
+            0.0148,
+            4.7654
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            135.5,
+            30.0,
+            50.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 113,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 269,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 24,
+            "cylinder": 43,
+            "cone": 4,
+            "sphere": 2,
+            "torus": 28,
+            "other": 12
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD026",
+      "title": "Exercise 26",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 20157.3986,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 9856.2273,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -23.6265,
+            0.0007,
+            2.2659
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            80.0,
+            30.2199,
+            40.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 55,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 125,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 11,
+            "cylinder": 24,
+            "sphere": 1,
+            "torus": 14,
+            "other": 5
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD027",
+      "title": "Exercise 27",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 30250.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 7800.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            21.7562,
+            -21.7562,
+            7.0661
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            50.0,
+            50.0,
+            20.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 11,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 27,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 11
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD028",
+      "title": "Exercise 28",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 19750.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 6150.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -20.0316,
+            20.0316,
+            -5.5063
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            50.0,
+            50.0,
+            20.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 11,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 27,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 11
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD029",
+      "title": "Exercise 29",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 15000.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 4700.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            -0.0,
+            8.3333
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            40.0,
+            25.0,
+            20.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 10,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 24,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 10
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD030",
+      "title": "Exercise 30",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 25000.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 7100.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            5.2,
+            0.6,
+            16.2
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            30.0,
+            40.0,
+            45.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 10,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 24,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 10
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD031",
+      "title": "Exercise 31",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 14000.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 4700.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -21.0714,
+            1.25,
+            -12.8571
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            40.0,
+            35.0,
+            30.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 12,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 29,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 12
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD032",
+      "title": "Exercise 32",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 943.1483,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 1864.1163,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0,
+            -0.0,
+            -5.2575
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            21.0,
+            21.0,
+            8.3939
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 135,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 372,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 71,
+            "cylinder": 54,
+            "cone": 8,
+            "sphere": 2
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD033",
+      "title": "Exercise 33",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 1617.7463,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 1994.3395,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0,
+            -0.0,
+            -1.6117
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            29.0,
+            29.0,
+            7.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 146,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 388,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 50,
+            "cylinder": 88,
+            "cone": 8
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD034",
+      "title": "Exercise 34",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 877.3777,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 1056.6467,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -2.7372,
+            -21.6565,
+            3.884
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            6.1436,
+            47.0,
+            9.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 30,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 84,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 14,
+            "cylinder": 16
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD035",
+      "title": "Exercise 35",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 1982.401,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 2770.4046,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -28.8149,
+            59.7,
+            -2.0194
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            38.0,
+            1.6,
+            38.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 36,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 98,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 18,
+            "cylinder": 18
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD036",
+      "title": "Exercise 36",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 206474.3072,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 49026.8718,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            -1.6388,
+            29.0266
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            120.0,
+            74.0,
+            89.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 33,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 72,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 17,
+            "cylinder": 16
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD037",
+      "title": "Exercise 37",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 24000.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 5200.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            20.0,
+            15.0,
+            10.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            40.0,
+            30.0,
+            20.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 6,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 12,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 6
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD038",
+      "title": "Exercise 38",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 82.3506,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 157.5125,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            0.0,
+            -4.3168
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            6.0464,
+            6.0464,
+            10.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 25,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 55,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 8,
+            "cylinder": 7,
+            "cone": 10
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD039",
+      "title": "Exercise 39",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 61.5094,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 208.4734,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0012,
+            0.5004,
+            -0.319
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            12.3093,
+            1.1466,
+            14.5497
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 14,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 36,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 6,
+            "cylinder": 8
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD040",
+      "title": "Exercise 40",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 141.406,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 236.4924,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            0.0,
+            2.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            8.0,
+            9.2376,
+            4.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 23,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 49,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 8,
+            "cylinder": 1,
+            "cone": 14
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD041",
+      "title": "Exercise 41",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 302.7171,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 403.3895,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            -0.0,
+            4.3874
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            5.5,
+            6.3509,
+            18.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 13,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 28,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 9,
+            "cylinder": 2,
+            "cone": 2
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD042",
+      "title": "Exercise 42",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 10037.2582,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 5844.9588,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            19.3863,
+            17.5,
+            4.3502
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            50.0,
+            35.0,
+            15.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 16,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 34,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 11,
+            "cylinder": 5
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD043",
+      "title": "Exercise 43",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 15345.3542,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 8029.2921,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            30.0,
+            30.0,
+            2.5
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            60.0,
+            60.0,
+            5.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 11,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 27,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 6,
+            "cylinder": 5
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD044",
+      "title": "Exercise 44",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 146160.0101,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 151117.2876,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0248,
+            80.3843,
+            1.6503
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            384.8,
+            165.0,
+            20.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 119,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 309,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 47,
+            "cylinder": 54,
+            "cone": 10,
+            "other": 8
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD045",
+      "title": "Exercise 45",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 26884.9031,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 25298.8035,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            2.1203,
+            -0.0006,
+            9.8114
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            82.0,
+            38.0,
+            67.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 25,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 49,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 12,
+            "cylinder": 13
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD046",
+      "title": "Exercise 46",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 13059.1711,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 6916.0668,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0,
+            -0.0,
+            6.9467
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            59.0,
+            41.0,
+            12.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 240,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 573,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 105,
+            "cylinder": 71,
+            "cone": 64
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD047",
+      "title": "Exercise 47",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 16.3099,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 50.7949,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0,
+            -0.0,
+            1.4284
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 11,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 23,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 9,
+            "cylinder": 1,
+            "cone": 1
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD048",
+      "title": "Exercise 48",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 8490.0681,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 4318.4995,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            21.0,
+            -7.0,
+            12.3337
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            42.0,
+            14.0,
+            32.8
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 23,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 59,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 13,
+            "cylinder": 6,
+            "cone": 4
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD049",
+      "title": "Exercise 49",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 368.3443,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 467.4899,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            0.0012,
+            -0.0012,
+            2.4084
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            10.5,
+            10.5,
+            5.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 42,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 95,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 12,
+            "cylinder": 8,
+            "other": 22
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD050",
+      "title": "Exercise 50",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 52.8687,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 144.7058,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0845,
+            0.042,
+            1.0598
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            9.1932,
+            9.2,
+            2.3323
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 6,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 12,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 2,
+            "other": 4
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD051",
+      "title": "Exercise 51",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 2223.0961,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 2118.6899,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            6.7802,
+            6.8094,
+            8.5
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            20.75,
+            20.75,
+            17.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 40,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 98,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 28,
+            "cylinder": 12
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD052",
+      "title": "Exercise 52",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 8705.8448,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 6281.3959,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            -0.0,
+            0.0,
+            17.9929
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            32.0,
+            32.0,
+            40.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 4,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 6,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 2,
+            "cone": 2
+          },
+          "comparison": "face_types_max",
+          "tolerance": 2,
+          "weight": 1
+        }
+      }
+    },
+    {
+      "question_id": "CAD053",
+      "title": "Exercise 53",
+      "coordinate_frame": "Right-handed frame fixed to the model as exported in the reference STEP file.",
+      "axis_order": "x, y, z",
+      "criteria": {
+        "volume": {
+          "enabled": true,
+          "expected": 11592.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "surface_area": {
+          "enabled": true,
+          "expected": 10548.0,
+          "comparison": "percentage",
+          "tolerance": 5,
+          "weight": 1
+        },
+        "center_of_mass": {
+          "enabled": true,
+          "expected": [
+            40.0,
+            30.2422,
+            1.5
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "bounding_box": {
+          "enabled": true,
+          "expected": [
+            80.0,
+            60.0,
+            3.0
+          ],
+          "comparison": "vector_max_component",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_bodies": {
+          "enabled": true,
+          "expected": 1,
+          "comparison": "count_tolerance",
+          "tolerance": 1,
+          "weight": 1
+        },
+        "number_of_solid_faces": {
+          "enabled": true,
+          "expected": 30,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "number_of_edges": {
+          "enabled": true,
+          "expected": 84,
+          "comparison": "count_tolerance",
+          "tolerance": 2,
+          "weight": 1
+        },
+        "face_types": {
+          "enabled": true,
+          "expected": {
+            "plane": 30
           },
           "comparison": "face_types_max",
           "tolerance": 2,

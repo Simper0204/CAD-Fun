@@ -62,6 +62,25 @@ def test_seeded_example_submission_is_a_perfect_answer() -> None:
     assert body["assessment"]["face_types"]["error"] == {"plane": 0}
 
 
+def test_all_seeded_questions_validate_and_score_perfectly() -> None:
+    questions = load_seed_questions()
+    assert len(questions) == 53
+    app = create_app(repository=InMemoryQuestionRepository(questions))
+    client = TestClient(app)
+    for question in questions:
+        response = client.post(
+            "/api/v1/assessments",
+            json={
+                "question_id": question.question_id,
+                "parameters": matching_submission(question).model_dump(mode="json"),
+            },
+        )
+        assert response.status_code == 200, question.question_id
+        body = response.json()
+        assert body["question_id"] == question.question_id
+        assert body["overall_score"] == 100.0, question.question_id
+
+
 def test_unknown_question_returns_404() -> None:
     client = _client_for(make_question())
     payload = {
